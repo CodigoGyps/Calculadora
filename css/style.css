@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(145deg, #ededed, #2a2a2a);
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  width: 320px;
+  background: linear-gradient(145deg, #1e1e1e, #2a2a2a);
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,1);
+  overflow: hidden;
+  color: #fff;  
+}
+
+.display {
+  background: linear-gradient(to bottom, #111, #000);
+  color: #0f0;
+  font-size: 2.5rem;
+  padding: 20px;
+  text-align: right;
+  overflow-x: auto;
+  border-bottom: 2px solid #444;
+  font-family: "Courier New", monospace;
+}
+
+.keys {
+  background: linear-gradient(145deg, #ffffff, #2a2a2a);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgb(0, 0, 0); 
+}
+
+.key {
+  background: linear-gradient(145deg, #ffffff, #2a2a2a);
+  border: none;
+  border-radius: 12px;
+  font-size: 1.5rem;
+  padding: 20px;
+  cursor: pointer;
+  transition: background 0.2s;
+  box-shadow: 0 4px 6px rgb(0, 0, 0);  
+}
+
+.key:hover {
+  background: linear-gradient(145deg, #2a2a2a, #ffffff);  
+}
+.key.active {
+  background: #700040 !important;
+  transform: scale(0.95);
+  color: rgb(249, 251, 249);
+}
+
+.key-op {
+  background: linear-gradient(145deg, #ff9500, #ea351e);
+  color: #fff;  
+}
+
+.key-op:hover {
+  background: linear-gradient(145deg, #ea351e, #ff9500);  
+}
+
+.key-op.active {
+  background: #ff0000 !important;
+  transform: scale(0.95);
+}
+
+.key-fn {
+  background: linear-gradient(145deg, #ff9500, #ea351e);
+  color: #fff; 
+}
+
+.key-fn:hover {
+  background: linear-gradient(145deg, #ea351e, #ff9500);
+}
+
+.key-fn.active {
+  background: #fa0000 !important;
+  transform: scale(0.95);
+}
+
+.key-equals {
+  background: linear-gradient(145deg, #34c759, #00496b);
+  grid-column: span 1;
+  color: #fff;
+}
+
+.key-equals:hover {
+  background: linear-gradient(145deg, #00496b, #34c759);
+}
+
+.key-equals.active {
+  background: #00fc15 !important;
+  transform: scale(0.95);
+  color: #00496b;
+}
+
+.key-zero {
+  grid-column: span 2;
+}
+
+
